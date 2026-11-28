@@ -28,8 +28,12 @@
     font-weight: 300 700;
 }
 
-html, body {
+html {
     height: 100%;
+    margin: 0;
+}
+
+body {
     margin: 0;
     display: flex;
     justify-content: space-between;
@@ -37,6 +41,7 @@ html, body {
 }
 
 body {
+    min-height: 100%; /* grow with content so the sticky back button can follow the whole page */
     font-family: Georgia, serif;
     font-weight: 400;
     line-height: 1.6;
@@ -159,6 +164,18 @@ footer p:first-child a:visited {
 footer a.attribution,
 footer a.attribution:visited {
     color: var(--color_text);
+}
+
+/* Keep the back button on screen while scrolling */
+.back {
+    position: sticky;
+    top: 20px;
+    z-index: 100;
+    pointer-events: none; /* the full-width container shouldn't block clicks on content under it */
+}
+
+.back a {
+    pointer-events: auto;
 }
 
 .back a:hover {
