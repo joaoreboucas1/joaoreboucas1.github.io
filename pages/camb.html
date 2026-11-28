@@ -31,34 +31,42 @@
     <div class="input-columns">
         <div class="input-group">
             <label for="H0">\( H_0 \) = </label>
+            <span class="tooltip">Hubble constant: the present-day expansion rate of the Universe, in km/s/Mpc. Defines \( h = H_0/(100\ \mathrm{km/s/Mpc}) \).</span>
             <input class="paramInput" id="H0" type="number" step="0.1" min="40" max="100" value="67.5">
         </div>
         <div class="input-group">
             <label for="As">\( 10^9 A_s \) = </label>
+            <span class="tooltip">Amplitude of the primordial curvature power spectrum, \( \mathcal{P}_\mathcal{R}(k) = A_s (k/k_0)^{n_s - 1} \), at the pivot scale \( k_0 = 0.05\ \mathrm{Mpc}^{-1} \).</span>
             <input class="paramInput" id="As" type="number" step="0.01" min="0.5" max="5" value="2.1">
         </div>
         <div class="input-group">
             <label for="ombh2">\( \Omega_b h^2 \) = </label>
+            <span class="tooltip">Physical baryon density today, \( \Omega_b h^2 \), where \( \Omega_b = \rho_b/\rho_c \) is the baryon density relative to the critical density.</span>
             <input class="paramInput" id="ombh2" type="number" step="0.0001" min="0.005" max="0.1" value="0.022">
         </div>
         <div class="input-group">
             <label for="ns">\( n_s \) = </label>
+            <span class="tooltip">Scalar spectral index: the tilt of the primordial power spectrum. \( n_s = 1 \) is scale invariant.</span>
             <input class="paramInput" id="ns" type="number" step="0.001" min="0.8" max="1.2" value="0.965">
         </div>
         <div class="input-group">
             <label for="omch2">\( \Omega_c h^2 \) = </label>
+            <span class="tooltip">Physical cold dark matter density today, \( \Omega_c h^2 \), where \( \Omega_c = \rho_c/\rho_\mathrm{crit} \).</span>
             <input class="paramInput" id="omch2" type="number" step="0.001" min="0.001" max="0.99" value="0.122">
         </div>
         <div class="input-group">
             <label for="tau">\( \tau \) = </label>
+            <span class="tooltip">Optical depth to reionization: the probability that a CMB photon scattered off free electrons after the Universe was reionized.</span>
             <input class="paramInput" id="tau" type="number" step="0.001" min="0.01" max="0.8" value="0.055">
         </div>
         <div class="input-group">
             <label for="mnu">\( \sum m_\nu \) [eV] = </label>
+            <span class="tooltip">Sum of the neutrino masses, in eV.</span>
             <input class="paramInput" id="mnu" type="number" step="0.01" min="0" max="5" value="0.06">
         </div>
         <div class="input-group">
             <label for="YHe">\( Y_\mathrm{He} \) = </label>
+            <span class="tooltip">Primordial helium mass fraction from Big Bang nucleosynthesis.</span>
             <input class="paramInput" id="YHe" type="number" step="0.001" min="0.2" max="0.5" value="0.245">
         </div>
     </div>

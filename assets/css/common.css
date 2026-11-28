@@ -198,3 +198,38 @@ footer a.attribution:visited {
         text-align: center;
     }
 }
+
+/* Hover tooltips for parameter inputs (distance and CAMB pages) */
+body .input-columns .input-group {
+    position: relative;
+}
+
+body .input-columns .input-group label {
+    cursor: help;
+}
+
+body .input-group .tooltip {
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.15s;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+    width: 260px;
+    max-width: 80vw;
+    padding: 8px 10px;
+    border-radius: 6px;
+    background: var(--color_footer);
+    color: var(--color_bg);
+    font-size: 0.85em;
+    line-height: 1.4;
+    text-align: left;
+    pointer-events: none;
+}
+
+body .input-group label:hover + .tooltip,
+body .input-group:focus-within .tooltip {
+    visibility: visible;
+    opacity: 1;
+}
