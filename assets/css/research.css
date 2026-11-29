@@ -6,6 +6,10 @@ body .density-gif {
     margin-bottom: 10px;
 }
 
+body .density-gif.half {
+    width: 30%;
+}
+
 body h1 {
     margin: 0% auto 1% auto;
 }
@@ -43,5 +47,9 @@ body h2 {
     /* Use most of the screen width on mobile, keeping the video as wide as the text */
     .research-body p, .research-body ul, .research-body form, body .density-gif {
         width: 90%;
+    }
+
+    body .density-gif.half {
+        width: 45%;
     }
 }
